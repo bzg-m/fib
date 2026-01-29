@@ -1,0 +1,41 @@
+## Node / workspace
+node_modules/
+packages/*/node_modules/
+
+# Vite / build outputs
+dist/
+packages/*/dist/
+build/
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.*.local
+.env.local
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-* 
+*.code-workspace
+
+# macOS
+.DS_Store
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage and test results
+coverage/
+.vitest/
+
+# Misc
+*.log
+.cache/
+.tmp/

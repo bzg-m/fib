@@ -1,0 +1,11 @@
+{
+  "name": "fib144",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "bootstrap": "npm install",
+    "test": "npm run -w packages/engine test",
+    "start:ui": "npm run -w packages/ui dev",
+    "build": "npm run -w packages/ui build"
+  }
+}
